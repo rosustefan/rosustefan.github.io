@@ -16,7 +16,7 @@ For all you old Nokia fans, you can play the Snake game I built [here](https://s
 
 And here's a little Rust snippet for your enjoyment:
 
-{% highlight rust linenos %}
+```rust
 
 #[wasm_bindgen]
 impl World {
@@ -34,5 +34,4 @@ impl World {
             points: 0,
         }
     }
-        
-{% endhighlight %}
+```
