@@ -13,6 +13,17 @@ main {
     padding: 2rem;
 }
 
+main a {
+    color: #6a4e2d;
+    text-decoration-color: rgba(106, 78, 45, 0.5);
+    text-underline-offset: 2px;
+}
+
+main a:hover {
+    color: #4a3520;
+    text-decoration-color: #4a3520;
+}
+
 img {
     display: block;
     max-width: 100%;
