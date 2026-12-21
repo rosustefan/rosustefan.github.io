@@ -11,7 +11,7 @@ In short, Rust lets you write performance-critical logic, compile it to WebAssem
 
 I decided to take this course because Rust is an amazing language, but has a steep learning curve. Unlike Python, where you can reach a beginner level within six months, Rust takes more time to master. Although I’ve been through `The Book` and other entry-level courses, Filip's course stood out. It combines Rust, WASM, and JS/TS into one fun project: building a Snake game!
 
-For all you old Nokia fans, you can play the Snake game I built [here](https://stefanrosu.ro/snake/). Have fun!
+For all you old Nokia fans, the Snake game I built is no longer running live, but the [source is on GitHub](https://github.com/rosustefan/the_snake_game). Have fun!
 
 And here's a little Rust snippet for your enjoyment:
 
