@@ -13,7 +13,7 @@
             <nav class="site-nav" aria-label="Primary navigation">
                 <a href="/" class="{% if request.url.path == '/' %}is-active{% endif %}">Home</a>
                 <a href="/blog" class="{% if request.url.path == '/blog' or request.url.path.startswith('/blog/') %}is-active{% endif %}">Blog</a>
-                <a href="/projects" class="{% if request.url.path == '/projects' or request.url.path.startswith('/projects/') %}is-active{% endif %}">Projects</a>
+                <a href="/projects" class="{% if request.url.path == '/projects' or request.url.path.startswith('/projects/') or request.url.path.startswith('/snake') %}is-active{% endif %}">Projects</a>
             </nav>
         </div>
     </header>

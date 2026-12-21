@@ -128,6 +128,17 @@ async def project_detail(request: Request, slug: str) -> HTMLResponse:
     )
 
 
+@app.get("/snake", response_class=HTMLResponse)
+async def snake(request: Request) -> HTMLResponse:
+    return templates.TemplateResponse(
+        request=request,
+        name="snake.html",
+        context={
+            "title": "Snake Game",
+        },
+    )
+
+
 @app.get("/{slug}", response_class=HTMLResponse)
 async def page(request: Request, slug: str) -> HTMLResponse:
     page = load_page(slug)

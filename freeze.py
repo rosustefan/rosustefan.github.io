@@ -17,7 +17,7 @@ OUT.mkdir(parents=True)
 
 client = TestClient(app)
 
-routes = ["/", "/blog", "/projects"]
+routes = ["/", "/blog", "/projects", "/snake"]
 routes += [f"/blog/{p.slug}" for p in list_posts()]
 routes += [f"/projects/{p.slug}" for p in list_projects()]
 routes += [f"/{p.stem}" for p in sorted((CONTENT / "pages").glob("*.md"))]
@@ -31,7 +31,6 @@ for route in routes:
 
 (OUT / "404.html").write_text(client.get("/no-such-page").text, encoding="utf-8")
 shutil.copytree(BASE / "static", OUT / "static")
-shutil.copytree(BASE / "snake", OUT / "snake")
 (OUT / ".nojekyll").write_text("")
 (OUT / "CNAME").write_text("stefanrosu.ro\n")
 
