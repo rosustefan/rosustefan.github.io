@@ -31,6 +31,7 @@ for route in routes:
 
 (OUT / "404.html").write_text(client.get("/no-such-page").text, encoding="utf-8")
 shutil.copytree(BASE / "static", OUT / "static")
+shutil.copytree(BASE / "snake", OUT / "snake")
 (OUT / ".nojekyll").write_text("")
 (OUT / "CNAME").write_text("stefanrosu.ro\n")
 

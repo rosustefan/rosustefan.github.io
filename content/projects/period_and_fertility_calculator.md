@@ -9,7 +9,7 @@ This project appeared by pure chance on my previous week's todo list. I was stud
 
 _Voilà !_ 
 
-The [`Period and Fertility Calendar Calculator`](https://github.com/rosustefan/period-and-fertility-calculator) is no longer hosted live; the source is on GitHub, and you can see it in the two screenshots below.
+The [`Period and Fertility Calendar Calculator`](https://github.com/rosustefan/period-and-fertility-calculator) is no longer hosted live. Its source is on GitHub, and you can see it in the two screenshots below.
 
 <div>
     <img src="/static/img/period_and_fertility_calculator_1_2.png" alt="input form and legend">
